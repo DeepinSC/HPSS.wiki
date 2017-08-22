@@ -18,6 +18,7 @@ I use Ubuntu 14.04 with GUI to be my master node OS(easier to transmit files bet
 
 ![](https://github.com/DeepinSC/HPSS/blob/master/screenshots/slave2.png)  
 
+**Notice** that all the setting of vitual machines are default except for master, which has 2Gb memory instead of default 1Gb, since the Ubuntu GUI consumes more memory than server.
 
 # References   
 > http://dblab.xmu.edu.cn/blog/install-hadoop/ ;  
