@@ -12,9 +12,12 @@ OS: Mac OS Sierra
 Using VMware Fusion to build 3 vitual machines, which are used for 1 master and 2 slaves in our cluster.  
 I use Ubuntu 14.04 with GUI to be my master node OS(easier to transmit files between Mac OS and the whole cluster), and Ubuntu 14.04 Server (no GUI) to be my slave nodes OS.  
 
-![](https://github.com/DeepinSC/HPSS/blob/master/screenshots/master.png)
-![](https://github.com/DeepinSC/HPSS/blob/master/screenshots/slave1.png)
-![](https://github.com/DeepinSC/HPSS/blob/master/screenshots/slave2.png)
+![](https://github.com/DeepinSC/HPSS/blob/master/screenshots/master.png)  
+
+![](https://github.com/DeepinSC/HPSS/blob/master/screenshots/slave1.png)  
+
+![](https://github.com/DeepinSC/HPSS/blob/master/screenshots/slave2.png)  
+
 
 # References   
 > http://dblab.xmu.edu.cn/blog/install-hadoop/ ;  
