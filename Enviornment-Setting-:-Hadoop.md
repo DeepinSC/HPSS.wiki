@@ -9,7 +9,7 @@ OS: Mac OS Sierra
 
 # Steps
 ## Step 1: Install Ubuntu 14.04
-Using VMware Fusion to build 3 vitual machines, which are used for 1 master and 2 slaves in our cluster.
+Using VMware Fusion to build 3 vitual machines, which are used for 1 master and 2 slaves in our cluster.  
 I use Ubuntu 14.04 with GUI to be my master node OS(easier to transmit files between Mac OS and the whole cluster), and Ubuntu 14.04 Server (no GUI) to be my slave nodes OS.
 
 
